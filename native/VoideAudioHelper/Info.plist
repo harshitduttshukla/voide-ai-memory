@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>local.voide.audiohelper</string>
+    <key>CFBundleName</key>
+    <string>VoideAudioHelper</string>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Voide captures microphone speech locally to transcribe and organize your personal memory database.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Voide optionally captures macOS system audio locally to transcribe meetings and media you explicitly choose to record.</string>
+    <key>LSUIElement</key>
+    <true/>
+</dict>
+</plist>

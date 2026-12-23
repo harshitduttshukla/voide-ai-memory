@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Native build output
+native/bin/
+
+# Local runtime data & secrets (never commit personal recordings or DBs)
+data/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.wav
+
+# macOS
+.DS_Store
